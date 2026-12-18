@@ -1,0 +1,9 @@
+video,true,pred,confidence,windows,window_acc,correct
+hook_s2_diag45_02,hook,hook,0.972,27,1.0,True
+hook_s2_front_01,hook,hook,0.997,30,1.0,True
+straight_s2_diag45_02,straight,hook,0.532,20,0.45,False
+straight_s2_front_01,straight,hook,0.459,17,0.353,False
+uppercut_s2_diag45_02,uppercut,uppercut,0.828,22,0.864,True
+uppercut_s2_front_01,uppercut,uppercut,0.94,26,1.0,True
+weaving_s2_diag45_02,weaving,weaving,1.0,27,1.0,True
+weaving_s2_front_01,weaving,weaving,1.0,29,1.0,True

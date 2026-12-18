@@ -1,0 +1,52 @@
+# ── 영상 ──
+data/raw_videos/
+data/test_videos/
+reports/visualization/
+*.mp4
+*.mov
+*.MOV
+*.avi
+
+# ── 다시 만들 수 있는 중간 결과 (용량이 큼) ──
+# p1_post_processing_final.py로 생성
+data/processed/
+# p4_predict.py / Unity용 CSV
+data/output/
+
+# 올리는 것:
+#   data/raw_keypoints/, data/test_keypoints/  (키포인트 npz, 영상 없이도 p2~p5 재현 가능)
+#   data/dataset/                              (p2 결과)
+#   checkpoints/                               (학습된 모델 가중치)
+#   hand_landmarker.task                       (p1에서 쓰는 MediaPipe 손 모델)
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# ── 환경 / 에디터 / OS ──
+.env
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+
+# 예전 데이터 경로를 쓰는 일회성 스크립트
+scripts/export_*.py
+scripts/package_*.py
+scripts/view_csv.py
+
+# Assignment 3(후처리 연구)의 결과물
+reports/visibility/
+reports/outliers/
+reports/smoothing/
+reports/ground_contact/
+reports/*.gif
+scripts/plot_*.py
+
+# 개인 공부 노트
+reports/exam_notes.md
+
+# 지난 과제
+scripts/ex/

@@ -1,0 +1,12 @@
+# Python 3.9
+torch==2.8.0
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.13.1
+matplotlib==3.9.4
+pillow==11.3.0
+opencv-contrib-python==4.11.0.86
+mediapipe==0.10.21
+protobuf==4.25.9
+viser==1.1.1
+tqdm==4.70.1
