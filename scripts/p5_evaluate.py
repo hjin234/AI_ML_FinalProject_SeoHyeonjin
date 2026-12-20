@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
 
-# 학습 때와 "똑같은" 전처리를 쓰기 위해 p2의 함수를 그대로 가져온다
+# 학습 때와 똑같은 전처리를 쓰기 위해 p2의 함수를 그대로 가져온다
 p2 = import_module("p2_create_dataset")
 load_raw_keypoints = p2.load_raw_keypoints
 create_sequences = p2.create_sequences

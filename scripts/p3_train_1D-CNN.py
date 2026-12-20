@@ -18,12 +18,6 @@ LEARNING_RATE = 0.001
 
 
 class ActionCNN(nn.Module):
-    """
-    1D-CNN: 시간축(30프레임)을 따라 합성곱을 한다.
-    input : (N, 30, 99)  = (배치, 프레임, 33관절 x xyz)
-    Conv1d는 (N, 채널, 길이)를 받으므로 (N, 99, 30)으로 바꿔서 넣는다.
-    → 99개 좌표를 채널로 보고, 연속된 5프레임씩 보면서 움직임 패턴을 찾는다.
-    """
 
     def __init__(self, num_features=99, num_classes=2):
         super().__init__()

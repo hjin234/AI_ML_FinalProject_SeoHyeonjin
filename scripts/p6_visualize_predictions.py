@@ -1,18 +1,3 @@
-"""
-테스트 영상 + 관절(정면/측면) + 실험별 예측 라벨을 한 화면에 그려서 MP4로 저장한다.
-
-  왼쪽  : 원본 영상 (위에 정답 라벨)
-  오른쪽: 3D 관절을 정면(x-y)과 측면(z-y)에서 본 모습
-  아래  : 실험마다 현재 프레임의 예측 라벨과 확신도 (초록 = 정답, 빨강 = 오답)
-
-예측은 p5_evaluate.py가 저장한 reports/evaluation/<실험>_per_window.csv 를 읽는다.
-윈도우 i는 프레임 [i*STRIDE, i*STRIDE + SEQ_LENGTH) 를 덮으므로,
-각 프레임에는 "중심이 가장 가까운 윈도우"의 예측을 표시한다.
-
-사용 예:
-  python scripts/p6_visualize_predictions.py --video straight_s2_front_01
-  python scripts/p6_visualize_predictions.py --all --exps exp0_mlp_raw exp2_cnn
-"""
 from pathlib import Path
 import sys
 import argparse

@@ -1,20 +1,3 @@
-"""
-Exp3: 1D-CNN + 회전 증강 (yaw rotation augmentation)
-
-Exp2(p3_train_1D-CNN.py)와 모델, 학습 설정, 클래스 가중치를 똑같이 두고
-"학습 데이터를 세로축(y) 기준으로 무작위 회전"하는 것만 추가했다.
-
-가설: 테스트에서 straight가 틀린 이유는 카메라 각도(정면 / 45도)에 따라
-      좌표가 달라지기 때문이다. 학습 때 여러 각도에서 본 것처럼 회전시키면
-      각도 변화에 덜 민감해질 것이다.
-
-- 회전은 학습(train)에만 적용한다. 검증과 테스트는 원본 그대로 둔다.
-- 매 배치마다 샘플별로 새 각도를 뽑는다. 같은 윈도우도 epoch마다 다른 각도로 보게 된다.
-- 좌표가 엉덩이 중심(원점)이라 원점 기준으로 회전하면 몸이 제자리에서 돈다.
-
-실행:
-  python scripts/p3_train_cnn_rotate.py | tee reports/evaluation/exp3_cnn_rotate_train_log.txt
-"""
 from pathlib import Path
 import importlib.util
 

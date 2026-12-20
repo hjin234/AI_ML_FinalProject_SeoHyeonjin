@@ -1,17 +1,3 @@
-"""
-실시간 확인용 뷰어 (viser, 브라우저에서 열림)
-
-  - 왼쪽 3D 화면 : 관절 스켈레톤 (마우스로 돌려보기 가능)
-  - 오른쪽 패널  : 원본 영상 프레임, 정답, 실험(모델)별 예측 + 4개 클래스 확률 막대
-  - 재생/정지, 속도, 프레임 슬라이더, 영상 선택
-
-예측은 CSV가 아니라 체크포인트(.pth)를 직접 불러서 계산한다.
-→ 새 실험을 하면 EXPERIMENTS에 한 줄만 추가하면 된다.
-
-실행:
-  python scripts/p7_live_viewer.py
-  → 브라우저에서 http://localhost:8080
-"""
 from pathlib import Path
 import sys
 import json

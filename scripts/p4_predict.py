@@ -16,7 +16,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from utils.viser_test import PoseViser
 from importlib import import_module
 
-# 최종 모델: Exp3 (1D-CNN + 회전 증강). 모델 구조는 p3_train_1D-CNN.py와 같다
+# 최종 모델: Exp3 (1D-CNN + 회전 증강). 모델 구조는 p3_train_1D-CNN.py와 같음
 ActionCNN = import_module("p3_train_1D-CNN").ActionCNN
 
 MODEL_PATH = ROOT / "checkpoints" / "exp3_cnn_rotate.pth"
